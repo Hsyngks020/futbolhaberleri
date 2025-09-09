@@ -1,0 +1,17 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; background:#f4f4f4; }
+header { background:#0d3b66; color:white; padding:20px; text-align:center; }
+nav { background:#144272; padding:10px; text-align:center; }
+nav a { color:white; margin:0 15px; text-decoration:none; font-weight:bold; }
+nav a:hover { text-decoration:underline; }
+.container { max-width:1000px; margin:20px auto; padding:10px; }
+.haber { background:white; margin-bottom:20px; padding:20px; border-radius:8px; box-shadow:0 0 8px rgba(0,0,0,0.1); }
+.haber h2 { margin-top:0; color:#0d3b66; }
+.haber small { color:gray; }
+.yorumlar { margin-top:20px; }
+.yorum { border-top:1px solid #ddd; padding:10px 0; }
+.yorum strong { color:#0d3b66; }
+.yorum-form { margin-top:15px; }
+.yorum-form input, .yorum-form textarea { width:100%; padding:10px; margin-bottom:10px; border:1px solid #ccc; border-radius:5px; }
+.yorum-form button { background:#0d3b66; color:white; padding:10px 15px; border:none; border-radius:5px; cursor:pointer; }
+.yorum-form button:hover { background:#144272; }
+footer { background:#0d3b66; color:white; text-align:center; padding:15px; margin-top:20px; }

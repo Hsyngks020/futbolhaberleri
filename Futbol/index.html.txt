@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futbol Haberleri</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>⚽ Futbol Haberleri</h1>
+    <p>En güncel futbol haberleri ve yorumlar burada!</p>
+  </header>
+  <nav>
+    <a href="#">Ana Sayfa</a>
+    <a href="#">Süper Lig</a>
+    <a href="#">Avrupa</a>
+    <a href="#">Yorumlar</a>
+  </nav>
+  <div class="container">
+    <div class="haber">
+      <h2>Galatasaray Derbiye Hazırlanıyor</h2>
+      <small>09.09.2025 - Hüseyin Göksu</small>
+      <p>Galatasaray bu hafta oynayacağı derbi için yoğun antrenman programına devam ediyor. Taraftarlar büyük bir heyecanla maçı bekliyor.</p>
+
+      <div class="yorumlar">
+        <h3>Yorumlar</h3>
+        <div id="yorumlar-1"></div>
+        <div class="yorum-form">
+          <input type="text" id="isim-1" placeholder="Adınız">
+          <textarea id="yorum-1" rows="3" placeholder="Yorumunuzu yazın..."></textarea>
+          <button onclick="yorumEkle(1)">Gönder</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="haber">
+      <h2>Fenerbahçe Yeni Transferini Duyurdu</h2>
+      <small>09.09.2025 - Hüseyin Göksu</small>
+      <p>Fenerbahçe orta sahaya takviye yaptı. Yeni transferin İstanbul’a geldiği ve imza atacağı öğrenildi.</p>
+
+      <div class="yorumlar">
+        <h3>Yorumlar</h3>
+        <div id="yorumlar-2"></div>
+        <div class="yorum-form">
+          <input type="text" id="isim-2" placeholder="Adınız">
+          <textarea id="yorum-2" rows="3" placeholder="Yorumunuzu yazın..."></textarea>
+          <button onclick="yorumEkle(2)">Gönder</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Futbol Haberleri - Hüseyin Göksu
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+function yorumEkle(id) {
+  let isim = document.getElementById("isim-" + id).value;
+  let yorum = document.getElementById("yorum-" + id).value;
+
+  if (isim.trim() === "" || yorum.trim() === "") {
+    alert("Lütfen adınızı ve yorumunuzu giriniz.");
+    return;
+  }
+
+  let yorumlarDiv = document.getElementById("yorumlar-" + id);
+  let yeniYorum = document.createElement("div");
+  yeniYorum.classList.add("yorum");
+  yeniYorum.innerHTML = "<strong>" + isim + ":</strong> " + yorum;
+  yorumlarDiv.appendChild(yeniYorum);
+
+  document.getElementById("isim-" + id).value = "";
+  document.getElementById("yorum-" + id).value = "";
+}
